@@ -1,0 +1,47 @@
+{
+  "item": {
+    "id": "979849812164",
+    "restype": "watchface",
+    "name": "Zip Type",
+    "description": "用一条拉链看时间。上排是小时，下排是分钟，数字的切片像拉链齿一样交错。中间的拉链头每秒向右挪一点，里布上的洗标慢慢露出。等到第 58 秒，就能读完那句「可摸鱼，勿倒流」。\n\n顶部七颗齿从周一排到周日，高亮当天。底部的小拉链随电量减少逐渐敞开。息屏时，数字只留下轮廓，拉链头停在中间。\n\n长按表盘进入编辑，可选橘子、薄荷、墨蓝三种配色。支持 12 / 24 小时制，也可以切换到「仅时间」样式，隐藏星期、日期和电量。",
+    "preview": [
+      "media/01-洗标海报.png",
+      "media/05-三色亮屏.png",
+      "media/06-三色息屏.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "ymuye61",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb11": {
+      "version": "1.1.4",
+      "file_name": "downloads/Zip-Type.bin",
+      "versionCode": 65796
+    },
+    "xmb11nfc": {
+      "version": "1.1.4",
+      "file_name": "downloads/Zip-Type.bin",
+      "versionCode": 65796
+    },
+    "xmb10": {
+      "version": "1.1.4",
+      "file_name": "downloads/Zip-Type.bin",
+      "versionCode": 65796
+    },
+    "xmb10nfc": {
+      "version": "1.1.4",
+      "file_name": "downloads/Zip-Type.bin",
+      "versionCode": 65796
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
